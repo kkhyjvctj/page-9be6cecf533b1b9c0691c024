@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "087864146fdf0678c8a0ff15",
+  "owner": "kkhyjvctj",
+  "repo": "page-9be6cecf533b1b9c0691c024",
+  "title": "GoToNet",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "9be6cecf533b1b9c0691c024",
+      "a": "GoToNet",
+      "b": "机场官网线路发布页",
+      "entity": "GoToNet",
+      "brand": "GoToNet",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "acc7f86bf5779cffdab193f4399db503b8aa3e152c1cfd70dbaa64778e34e4a9",
+      "content": {
+        "primary_entity": "GoToNet",
+        "keyword1": "GoToNet",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，面向需要稳定跨境网络连接的用户提供多档订阅方案，覆盖基础浏览、流媒体解锁与游戏专线加速等场景。套餐按月或按年计费，设备数量与流量额度随档位递增，便于根据个人或团队需求灵活选择。",
+          "AI_HERO_SUBTITLE": "GoToNet 多档套餐灵活选",
+          "AI_HERO_INTRO": "GoToNet 提供基础版、旗舰版与团队版三档订阅，价格从每月 15 元到 85 元，流量从 100GB 到 1000GB，支持同时在线设备从 3 台到 20 台。用户可结合自身设备数量与流量消耗，选择合适的计费周期。",
+          "AI_VISUAL_TITLE": "GoToNet 套餐与订阅选择",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "月付年付灵活切换",
+          "AI_HIGHLIGHT_3": "客户端按设备类型选择",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURES_INTRO": "根据设备数量、月流量需求与预算，快速匹配合适的 GoToNet 订阅档位。",
+          "AI_FEATURE_TITLE_1": "按设备数选档",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，多设备用户建议从旗舰版起步。",
+          "AI_FEATURE_TITLE_2": "按流量需求选档",
+          "AI_FEATURE_TEXT_2": "每月 100GB 适合轻度浏览，300GB 满足流媒体与日常使用，1000GB 适合团队共享。",
+          "AI_FEATURE_TITLE_3": "按周期选付费方式",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付更划算：基础版年付 150 元，旗舰版 350 元，团队版 850 元。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "根据当前使用的设备系统，选择对应的 GoToNet 客户端或兼容工具，按订阅信息完成配置。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "GoToNet 三档套餐在价格、流量与设备数上逐级提升，旗舰版额外提供 IPLC 专线与优先支持。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_GUIDE_INTRO": "从选择服务到完成订阅配置，三步即可开始使用 GoToNet。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "根据设备数量和月流量，在基础版、旗舰版与团队版中选定一档。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认所用设备系统是否在支持范围内，并记录对应的客户端名称。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "参照所选客户端的文档，导入订阅信息，完成连接设置。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "GoToNet 三档套餐的主要区别是什么？",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、3 台设备；旗舰版每月 300GB、5 台设备并含 IPLC 专线；团队版每月 1000GB、20 台设备并支持定制路由。",
+          "AI_FAQ_QUESTION_2": "年付比月付节省多少？",
+          "AI_FAQ_ANSWER_2": "基础版年付 150 元，旗舰版 350 元，团队版 850 元，相当于按月付价格的十个月左右，长期使用更划算。",
+          "AI_FAQ_QUESTION_3": "同一时间可以在几台设备上使用？",
+          "AI_FAQ_ANSWER_3": "基础版支持 3 台设备同时在线，旗舰版 5 台，团队版 20 台。超出数量可能导致连接中断，建议按实际设备数选档。",
+          "AI_FAQ_QUESTION_4": "如何在电脑或手机上配置订阅？",
+          "AI_FAQ_ANSWER_4": "先确认设备系统，选择对应客户端，再依照客户端文档导入订阅信息。不同系统的配置界面存在差异，以客户端内说明为准。",
+          "AI_FAQ_QUESTION_5": "升级套餐后流量和设备数会立即变化吗？",
+          "AI_FAQ_ANSWER_5": "升级后新套餐的流量额度与设备数量通常在下一个计费周期生效，具体时间取决于购买渠道的处理节奏。",
+          "AI_CLOSING_TITLE": "选对套餐，连接更顺畅",
+          "AI_CLOSING_TEXT": "根据设备与流量需求选定 GoToNet 套餐，按步骤完成客户端订阅配置。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "fxrejbd.cn",
+    "host": "fxrejbd.cn"
+  },
+  "file_hashes": {
+    "index.html": "ab385eebc96a27a928827340ef2c8ffe93c46d0c4204bd89b7555a0139bfff9f",
+    "sitemap.xml": "7d023decb945a22e8880d96893a03a5e348881bfe343d92e6e4f328b46f1a38e",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "f54a59e643991c4c80689e1a5edc7b1fc5ad1c984bfd431ae0f48cb515cfa1c9",
+    "robots.txt": "b5c97223d817d3cb06624d2217d9ac3b74218c85486d8e0d6f5b7561101b5876",
+    "179362b5b1569ca356a47a19f8ce1bfd.txt": "81009929d8d0d3e06dfe0faf832ec2223f4b3992814b89c3e6b63dd78af1b2f0"
+  },
+  "revision": "a846e43fc9eaf67e1c014838bf62f98ead6889fb94404b41dac8b2cbeaf2b279"
+}
